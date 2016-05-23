@@ -1,1 +1,3 @@
-Welcome to the naterade-ios wiki!
+Steps for setup:
+1) Install xcode
+2)
